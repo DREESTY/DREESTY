@@ -25,13 +25,13 @@
   <img src="https://img.shields.io/badge/Manipal_University_Jaipur-Class_of_2027-312E81?style=flat-square&logo=google-scholar&logoColor=EAF2FF" alt="Manipal University Jaipur, Class of 2027" />
 </div>
 
-<p align="center"><img src="./assets/profile-divider.svg" alt="" width="100%" height="4" /></p>
+![](./assets/profile-divider.svg)
 
 ## ◈ About
 
 I’m **Dreesty**, a Computer Science & Engineering student specializing in Data Science at **Manipal University Jaipur**. I build applied AI systems across retrieval-augmented generation, agentic workflows, accessible multimodal interfaces, and privacy-preserving machine learning.
 
-<p align="center"><img src="./assets/profile-divider.svg" alt="" width="100%" height="4" /></p>
+![](./assets/profile-divider.svg)
 
 ## 🎓 Education & research
 
@@ -50,7 +50,7 @@ I’m **Dreesty**, a Computer Science & Engineering student specializing in Data
 
 **Highlights:** JP Morgan Code for Good finalist · 5× Dean’s List Awardee · Treasurer, Her Campus MUJ
 
-<p align="center"><img src="./assets/profile-divider.svg" alt="" width="100%" height="4" /></p>
+![](./assets/profile-divider.svg)
 
 ## 🧪 Selected work
 
@@ -93,7 +93,7 @@ I’m **Dreesty**, a Computer Science & Engineering student specializing in Data
   </tr>
 </table>
 
-<p align="center"><img src="./assets/profile-divider.svg" alt="" width="100%" height="4" /></p>
+![](./assets/profile-divider.svg)
 
 ## 🧰 Toolkit
 
@@ -119,7 +119,7 @@ I’m **Dreesty**, a Computer Science & Engineering student specializing in Data
   </p>
 </div>
 
-<hr />
+![](./assets/profile-divider.svg)
 
 ## 📊 GitHub signals
 
@@ -144,7 +144,7 @@ I’m **Dreesty**, a Computer Science & Engineering student specializing in Data
   </picture>
 </div>
 
-<p align="center"><img src="./assets/profile-divider.svg" alt="" width="100%" height="4" /></p>
+![](./assets/profile-divider.svg)
 
 ## 🐍 Contribution activity
 
@@ -154,13 +154,13 @@ I’m **Dreesty**, a Computer Science & Engineering student specializing in Data
   <img alt="Animated contribution graph" src="https://raw.githubusercontent.com/DREESTY/DREESTY/output/github-snake.svg" width="100%" />
 </picture>
 
-<p align="center"><img src="./assets/profile-divider.svg" alt="" width="100%" height="4" /></p>
+![](./assets/profile-divider.svg)
 
 ## ✦ Beyond the build
 
 Themes across my research and projects: **privacy-preserving ML**, **agentic AI**, and **accessible technology**. Small fact: I’ve earned the **Dean’s List five times**.
 
-<p align="center"><img src="./assets/profile-divider.svg" alt="" width="100%" height="4" /></p>
+![](./assets/profile-divider.svg)
 
 ## 🤝 Connect
 
