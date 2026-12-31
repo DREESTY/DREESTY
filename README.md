@@ -4,10 +4,20 @@
     width="100%"
     alt="Dreesty — AI, data science, research"
   />
-  <img
-    src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=720&height=48&lines=Applied+AI+%26+Data+Science;RAG+%26+Agentic+Systems;Privacy-Preserving+Machine+Learning"
-    alt="Applied AI and data science; RAG and agentic systems; privacy-preserving machine learning"
-  />
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=720&height=48&lines=Applied+AI+%26+Data+Science;RAG+%26+Agentic+Systems;Privacy-Preserving+Machine+Learning"
+    />
+    <source
+      media="(prefers-color-scheme: light)"
+      srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=2800&pause=900&color=2563EB&center=true&vCenter=true&width=720&height=48&lines=Applied+AI+%26+Data+Science;RAG+%26+Agentic+Systems;Privacy-Preserving+Machine+Learning"
+    />
+    <img
+      src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=2800&pause=900&color=2563EB&center=true&vCenter=true&width=720&height=48&lines=Applied+AI+%26+Data+Science;RAG+%26+Agentic+Systems;Privacy-Preserving+Machine+Learning"
+      alt="Applied AI and data science; RAG and agentic systems; privacy-preserving machine learning"
+    />
+  </picture>
   <br />
   <a href="https://github.com/DREESTY">
     <img src="https://img.shields.io/badge/GitHub-DREESTY-111827?style=flat-square&logo=github&logoColor=EAF2FF" alt="GitHub: DREESTY" />
@@ -15,11 +25,15 @@
   <img src="https://img.shields.io/badge/Manipal_University_Jaipur-Class_of_2027-312E81?style=flat-square&logo=google-scholar&logoColor=EAF2FF" alt="Manipal University Jaipur, Class of 2027" />
 </div>
 
-## About
+<hr />
+
+## ◈ About
 
 I’m **Dreesty**, a Computer Science & Engineering student specializing in Data Science at **Manipal University Jaipur**. I build applied AI systems across retrieval-augmented generation, agentic workflows, accessible multimodal interfaces, and privacy-preserving machine learning.
 
-## Education & research
+<hr />
+
+## 🎓 Education & research
 
 <table>
   <tr>
@@ -36,7 +50,9 @@ I’m **Dreesty**, a Computer Science & Engineering student specializing in Data
 
 **Highlights:** JP Morgan Code for Good finalist · 5× Dean’s List Awardee · Treasurer, Her Campus MUJ
 
-## Selected work
+<hr />
+
+## 🧪 Selected work
 
 <table>
   <tr>
@@ -77,35 +93,60 @@ I’m **Dreesty**, a Computer Science & Engineering student specializing in Data
   </tr>
 </table>
 
-## Toolkit
+<hr />
 
-**Languages**<br />
-<img src="https://skillicons.dev/icons?i=python,java,ts&theme=dark" alt="Python, Java, and TypeScript icons" />
-
-**AI &amp; machine learning**<br />
-<img src="https://skillicons.dev/icons?i=pytorch,opencv&theme=dark" alt="PyTorch and OpenCV icons" />
-<br /><sub>LangChain · LangGraph · FAISS · Microsoft SEAL</sub>
-
-**Web &amp; APIs**<br />
-<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,nodejs&theme=dark" alt="React, Next.js, Tailwind CSS, and Node.js icons" />
-<br /><sub>FastAPI · Spring Boot</sub>
-
-**Data &amp; delivery**<br />
-<img src="https://skillicons.dev/icons?i=postgres,docker,githubactions,git&theme=dark" alt="PostgreSQL, Docker, GitHub Actions, and Git icons" />
-<br /><sub>SQL · Power BI</sub>
-
-## GitHub signals
+## 🧰 Toolkit
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=DREESTY&show_icons=true&hide_border=true&bg_color=0B1020&title_color=A78BFA&icon_color=38BDF8&text_color=CBD5E1" alt="GitHub statistics for DREESTY" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DREESTY&layout=compact&hide_border=true&bg_color=0B1020&title_color=A78BFA&text_color=CBD5E1" alt="Most used languages on GitHub" />
+  <p>
+    <strong>Languages</strong><br />
+    <img src="https://skillicons.dev/icons?i=python,java,ts&theme=dark" alt="Python, Java, and TypeScript icons" />
+  </p>
+  <p>
+    <strong>AI &amp; machine learning</strong><br />
+    <img src="https://skillicons.dev/icons?i=pytorch,opencv&theme=dark" alt="PyTorch and OpenCV icons" /><br />
+    <sub>LangChain · LangGraph · FAISS · Microsoft SEAL</sub>
+  </p>
+  <p>
+    <strong>Web &amp; APIs</strong><br />
+    <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,nodejs&theme=dark" alt="React, Next.js, Tailwind CSS, and Node.js icons" /><br />
+    <sub>FastAPI · Spring Boot</sub>
+  </p>
+  <p>
+    <strong>Data &amp; delivery</strong><br />
+    <img src="https://skillicons.dev/icons?i=postgres,docker,githubactions,git&theme=dark" alt="PostgreSQL, Docker, GitHub Actions, and Git icons" /><br />
+    <sub>SQL · Power BI</sub>
+  </p>
+</div>
+
+<hr />
+
+## 📊 GitHub signals
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=DREESTY&theme=github_dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=DREESTY&theme=github" />
+    <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=DREESTY&theme=github" alt="GitHub statistics for DREESTY" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=DREESTY&theme=github_dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=DREESTY&theme=github" />
+    <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=DREESTY&theme=github" alt="Top programming languages by repository for DREESTY" />
+  </picture>
 </div>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=DREESTY&hide_border=true&background=0B1020&ring=A78BFA&fire=38BDF8&currStreakLabel=A78BFA&sideLabels=CBD5E1&currStreakNum=EAF2FF&sideNums=EAF2FF&dates=94A3B8" alt="GitHub contribution streak for DREESTY" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=DREESTY&theme=dark&hide_border=true&background=0B1020&ring=A78BFA&fire=38BDF8&currStreakLabel=A78BFA&sideLabels=CBD5E1&currStreakNum=EAF2FF&sideNums=EAF2FF&dates=94A3B8" />
+    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=DREESTY&theme=default&hide_border=true&ring=2563EB&fire=7C3AED&currStreakLabel=312E81&sideLabels=334155&currStreakNum=0F172A&sideNums=0F172A&dates=64748B" />
+    <img src="https://streak-stats.demolab.com?user=DREESTY&theme=default&hide_border=true&ring=2563EB&fire=7C3AED&currStreakLabel=312E81&sideLabels=334155&currStreakNum=0F172A&sideNums=0F172A&dates=64748B" alt="GitHub contribution streak for DREESTY" />
+  </picture>
 </div>
 
-## Contribution activity
+<hr />
+
+## 🐍 Contribution activity
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DREESTY/DREESTY/output/github-snake-dark.svg" />
@@ -113,15 +154,22 @@ I’m **Dreesty**, a Computer Science & Engineering student specializing in Data
   <img alt="Animated contribution graph" src="https://raw.githubusercontent.com/DREESTY/DREESTY/output/github-snake.svg" width="100%" />
 </picture>
 
-## Beyond the build
+<hr />
+
+## ✦ Beyond the build
 
 Themes across my research and projects: **privacy-preserving ML**, **agentic AI**, and **accessible technology**. Small fact: I’ve earned the **Dean’s List five times**.
 
-## Connect
+<hr />
+
+## 🤝 Connect
 
 <div align="center">
   <a href="https://github.com/DREESTY">
     <img src="https://img.shields.io/badge/GitHub-DREESTY-111827?style=for-the-badge&logo=github&logoColor=EAF2FF" alt="GitHub profile" />
+  </a>
+  <a href="https://www.linkedin.com/in/dreesty/">
+    <img src="https://img.shields.io/badge/LinkedIn-Dreesty-1D4ED8?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn profile" />
   </a>
 </div>
 
