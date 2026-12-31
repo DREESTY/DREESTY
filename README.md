@@ -138,7 +138,7 @@ I’m **Dreesty**, a Computer Science & Engineering student specializing in Data
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=DREESTY&theme=dark&hide_border=true" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=DREESTY&theme=github-dark-blue&hide_border=true" />
     <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=DREESTY&theme=default&hide_border=true&ring=2563EB&fire=7C3AED&currStreakLabel=312E81&sideLabels=334155&currStreakNum=0F172A&sideNums=0F172A&dates=64748B" />
     <img src="https://streak-stats.demolab.com?user=DREESTY&theme=default&hide_border=true&ring=2563EB&fire=7C3AED&currStreakLabel=312E81&sideLabels=334155&currStreakNum=0F172A&sideNums=0F172A&dates=64748B" alt="GitHub contribution streak for DREESTY" />
   </picture>
