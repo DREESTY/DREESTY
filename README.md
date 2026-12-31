@@ -25,13 +25,13 @@
   <img src="https://img.shields.io/badge/Manipal_University_Jaipur-Class_of_2027-312E81?style=flat-square&logo=google-scholar&logoColor=EAF2FF" alt="Manipal University Jaipur, Class of 2027" />
 </div>
 
-<hr />
+<p align="center"><img src="./assets/profile-divider.svg" alt="" width="100%" height="4" /></p>
 
 ## ◈ About
 
 I’m **Dreesty**, a Computer Science & Engineering student specializing in Data Science at **Manipal University Jaipur**. I build applied AI systems across retrieval-augmented generation, agentic workflows, accessible multimodal interfaces, and privacy-preserving machine learning.
 
-<hr />
+<p align="center"><img src="./assets/profile-divider.svg" alt="" width="100%" height="4" /></p>
 
 ## 🎓 Education & research
 
@@ -50,7 +50,7 @@ I’m **Dreesty**, a Computer Science & Engineering student specializing in Data
 
 **Highlights:** JP Morgan Code for Good finalist · 5× Dean’s List Awardee · Treasurer, Her Campus MUJ
 
-<hr />
+<p align="center"><img src="./assets/profile-divider.svg" alt="" width="100%" height="4" /></p>
 
 ## 🧪 Selected work
 
@@ -93,7 +93,7 @@ I’m **Dreesty**, a Computer Science & Engineering student specializing in Data
   </tr>
 </table>
 
-<hr />
+<p align="center"><img src="./assets/profile-divider.svg" alt="" width="100%" height="4" /></p>
 
 ## 🧰 Toolkit
 
@@ -138,13 +138,13 @@ I’m **Dreesty**, a Computer Science & Engineering student specializing in Data
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=DREESTY&theme=dark&hide_border=true&background=0B1020&ring=A78BFA&fire=38BDF8&currStreakLabel=A78BFA&sideLabels=CBD5E1&currStreakNum=EAF2FF&sideNums=EAF2FF&dates=94A3B8" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=DREESTY&theme=dark&hide_border=true" />
     <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=DREESTY&theme=default&hide_border=true&ring=2563EB&fire=7C3AED&currStreakLabel=312E81&sideLabels=334155&currStreakNum=0F172A&sideNums=0F172A&dates=64748B" />
     <img src="https://streak-stats.demolab.com?user=DREESTY&theme=default&hide_border=true&ring=2563EB&fire=7C3AED&currStreakLabel=312E81&sideLabels=334155&currStreakNum=0F172A&sideNums=0F172A&dates=64748B" alt="GitHub contribution streak for DREESTY" />
   </picture>
 </div>
 
-<hr />
+<p align="center"><img src="./assets/profile-divider.svg" alt="" width="100%" height="4" /></p>
 
 ## 🐍 Contribution activity
 
@@ -154,13 +154,13 @@ I’m **Dreesty**, a Computer Science & Engineering student specializing in Data
   <img alt="Animated contribution graph" src="https://raw.githubusercontent.com/DREESTY/DREESTY/output/github-snake.svg" width="100%" />
 </picture>
 
-<hr />
+<p align="center"><img src="./assets/profile-divider.svg" alt="" width="100%" height="4" /></p>
 
 ## ✦ Beyond the build
 
 Themes across my research and projects: **privacy-preserving ML**, **agentic AI**, and **accessible technology**. Small fact: I’ve earned the **Dean’s List five times**.
 
-<hr />
+<p align="center"><img src="./assets/profile-divider.svg" alt="" width="100%" height="4" /></p>
 
 ## 🤝 Connect
 
