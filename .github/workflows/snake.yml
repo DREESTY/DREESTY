@@ -14,7 +14,7 @@ jobs:
   generate:
     runs-on: ubuntu-latest
     permissions:
-      contents: write
+      contents: read
     steps:
       - name: Check out repository
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
@@ -24,7 +24,7 @@ jobs:
       - name: Generate light GitHub summary cards
         uses: vn7n24fzkq/github-profile-summary-cards@013f426c6138c2ae6950be05416128a1b358a6d5
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.PROFILE_STATS_TOKEN || secrets.GITHUB_TOKEN }}
         with:
           USERNAME: DREESTY
           THEME: github
@@ -33,7 +33,7 @@ jobs:
       - name: Generate dark GitHub summary cards
         uses: vn7n24fzkq/github-profile-summary-cards@013f426c6138c2ae6950be05416128a1b358a6d5
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.PROFILE_STATS_TOKEN || secrets.GITHUB_TOKEN }}
         with:
           USERNAME: DREESTY
           THEME: github_dark
@@ -43,25 +43,33 @@ jobs:
         run: |
           set -euo pipefail
           mkdir -p dist
+          for source in \
+            profile-summary-card-output/github/3-stats.svg \
+            profile-summary-card-output/github/1-repos-per-language.svg \
+            profile-summary-card-output/github_dark/3-stats.svg \
+            profile-summary-card-output/github_dark/1-repos-per-language.svg; do
+            if [[ ! -s "$source" ]]; then
+              echo "::error title=Stats card generation failed::Missing $source. Add PROFILE_STATS_TOKEN with read-only public repository and profile access, then rerun."
+              exit 1
+            fi
+          done
           cp profile-summary-card-output/github/3-stats.svg dist/stats-light.svg
           cp profile-summary-card-output/github/1-repos-per-language.svg dist/languages-light.svg
           cp profile-summary-card-output/github_dark/3-stats.svg dist/stats-dark.svg
           cp profile-summary-card-output/github_dark/1-repos-per-language.svg dist/languages-dark.svg
-          test -s dist/stats-light.svg
-          test -s dist/languages-light.svg
-          test -s dist/stats-dark.svg
-          test -s dist/languages-dark.svg
 
       - name: Generate light streak card
         uses: DenverCoder1/github-readme-streak-stats@646e839390647438131ee92754e182d1a026a339
         with:
           path: dist/streak-light.svg
+          token: ${{ secrets.PROFILE_STATS_TOKEN || secrets.GITHUB_TOKEN }}
           options: "user=DREESTY&theme=default&hide_border=true&disable_animations=true&timezone=Asia/Kolkata&ring=2563EB&fire=7C3AED&currStreakLabel=312E81&sideLabels=334155&currStreakNum=0F172A&sideNums=0F172A&dates=64748B"
 
       - name: Generate dark streak card
         uses: DenverCoder1/github-readme-streak-stats@646e839390647438131ee92754e182d1a026a339
         with:
           path: dist/streak-dark.svg
+          token: ${{ secrets.PROFILE_STATS_TOKEN || secrets.GITHUB_TOKEN }}
           options: "user=DREESTY&theme=dark&hide_border=true&disable_animations=true&timezone=Asia/Kolkata&background=0B1020&border=1E293B&stroke=1E293B&ring=38BDF8&fire=8B5CF6&currStreakLabel=93C5FD&sideLabels=C4B5FD&currStreakNum=EAF2FF&sideNums=EAF2FF&dates=94A3B8"
 
       - name: Generate contribution snake
@@ -71,6 +79,41 @@ jobs:
           outputs: |
             dist/github-snake.svg
             dist/github-snake-dark.svg?palette=github-dark
+
+      - name: Upload generated profile assets
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: profile-assets
+          path: dist/
+          if-no-files-found: error
+          retention-days: 1
+
+  publish:
+    needs: generate
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Download generated profile assets
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333
+        with:
+          name: profile-assets
+          path: dist/
+
+      - name: Verify generated profile assets
+        run: |
+          set -euo pipefail
+          for asset in \
+            dist/stats-light.svg \
+            dist/stats-dark.svg \
+            dist/languages-light.svg \
+            dist/languages-dark.svg \
+            dist/streak-light.svg \
+            dist/streak-dark.svg \
+            dist/github-snake.svg \
+            dist/github-snake-dark.svg; do
+            test -s "$asset"
+          done
 
       - name: Publish generated assets to output branch
         uses: peaceiris/actions-gh-pages@84c30a85c19949d7eee79c4ff27748b70285e453
