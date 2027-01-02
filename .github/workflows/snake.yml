@@ -1,36 +1,81 @@
-name: Generate contribution snake
+name: Refresh profile stats and contribution snake
 
 on:
   schedule:
-    - cron: "0 0 * * *"
+    - cron: "17 0 * * *"
   workflow_dispatch:
   push:
     branches:
       - main
 
-permissions:
-  contents: write
+permissions: {}
 
 jobs:
   generate:
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
     steps:
       - name: Check out repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
           persist-credentials: false
 
-      - name: Generate snake SVGs
-        uses: Platane/snk@v3
+      - name: Generate light GitHub summary cards
+        uses: vn7n24fzkq/github-profile-summary-cards@013f426c6138c2ae6950be05416128a1b358a6d5
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        with:
+          USERNAME: DREESTY
+          THEME: github
+          AUTO_PUSH: false
+
+      - name: Generate dark GitHub summary cards
+        uses: vn7n24fzkq/github-profile-summary-cards@013f426c6138c2ae6950be05416128a1b358a6d5
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        with:
+          USERNAME: DREESTY
+          THEME: github_dark
+          AUTO_PUSH: false
+
+      - name: Stage summary cards for publication
+        run: |
+          set -euo pipefail
+          mkdir -p dist
+          cp profile-summary-card-output/github/3-stats.svg dist/stats-light.svg
+          cp profile-summary-card-output/github/1-repos-per-language.svg dist/languages-light.svg
+          cp profile-summary-card-output/github_dark/3-stats.svg dist/stats-dark.svg
+          cp profile-summary-card-output/github_dark/1-repos-per-language.svg dist/languages-dark.svg
+          test -s dist/stats-light.svg
+          test -s dist/languages-light.svg
+          test -s dist/stats-dark.svg
+          test -s dist/languages-dark.svg
+
+      - name: Generate light streak card
+        uses: DenverCoder1/github-readme-streak-stats@646e839390647438131ee92754e182d1a026a339
+        with:
+          path: dist/streak-light.svg
+          options: "user=DREESTY&theme=default&hide_border=true&disable_animations=true&timezone=Asia/Kolkata&ring=2563EB&fire=7C3AED&currStreakLabel=312E81&sideLabels=334155&currStreakNum=0F172A&sideNums=0F172A&dates=64748B"
+
+      - name: Generate dark streak card
+        uses: DenverCoder1/github-readme-streak-stats@646e839390647438131ee92754e182d1a026a339
+        with:
+          path: dist/streak-dark.svg
+          options: "user=DREESTY&theme=dark&hide_border=true&disable_animations=true&timezone=Asia/Kolkata&background=0B1020&border=1E293B&stroke=1E293B&ring=38BDF8&fire=8B5CF6&currStreakLabel=93C5FD&sideLabels=C4B5FD&currStreakNum=EAF2FF&sideNums=EAF2FF&dates=94A3B8"
+
+      - name: Generate contribution snake
+        uses: Platane/snk@d8f6715049803e982ee5ff501b6b9b7d5deeb09b
         with:
           github_user_name: DREESTY
           outputs: |
             dist/github-snake.svg
             dist/github-snake-dark.svg?palette=github-dark
 
-      - name: Publish SVGs to output branch
-        uses: peaceiris/actions-gh-pages@v4
+      - name: Publish generated assets to output branch
+        uses: peaceiris/actions-gh-pages@84c30a85c19949d7eee79c4ff27748b70285e453
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
           publish_branch: output
           publish_dir: ./dist
+          commit_message: "Refresh generated profile assets"

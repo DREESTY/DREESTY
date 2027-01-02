@@ -125,22 +125,22 @@ I’m **Dreesty**, a Computer Science & Engineering student specializing in Data
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=DREESTY&theme=github_dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=DREESTY&theme=github" />
-    <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=DREESTY&theme=github" alt="GitHub statistics for DREESTY" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DREESTY/DREESTY/output/stats-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/DREESTY/DREESTY/output/stats-light.svg" />
+    <img width="49%" src="https://raw.githubusercontent.com/DREESTY/DREESTY/output/stats-light.svg" alt="GitHub statistics for DREESTY" />
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=DREESTY&theme=github_dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=DREESTY&theme=github" />
-    <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=DREESTY&theme=github" alt="Top programming languages by repository for DREESTY" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DREESTY/DREESTY/output/languages-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/DREESTY/DREESTY/output/languages-light.svg" />
+    <img width="49%" src="https://raw.githubusercontent.com/DREESTY/DREESTY/output/languages-light.svg" alt="Top programming languages by repository for DREESTY" />
   </picture>
 </div>
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=DREESTY&theme=github-dark-blue&hide_border=true&disable_animations=true" />
-    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=DREESTY&theme=default&hide_border=true&disable_animations=true&ring=2563EB&fire=7C3AED&currStreakLabel=312E81&sideLabels=334155&currStreakNum=0F172A&sideNums=0F172A&dates=64748B" />
-    <img src="https://streak-stats.demolab.com?user=DREESTY&theme=default&hide_border=true&disable_animations=true&ring=2563EB&fire=7C3AED&currStreakLabel=312E81&sideLabels=334155&currStreakNum=0F172A&sideNums=0F172A&dates=64748B" alt="GitHub contribution streak for DREESTY" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DREESTY/DREESTY/output/streak-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/DREESTY/DREESTY/output/streak-light.svg" />
+    <img src="https://raw.githubusercontent.com/DREESTY/DREESTY/output/streak-light.svg" alt="GitHub contribution streak for DREESTY" />
   </picture>
 </div>
 
