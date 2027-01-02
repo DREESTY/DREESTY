@@ -30,6 +30,21 @@ jobs:
           THEME: github
           AUTO_PUSH: false
 
+      - name: Stage light summary cards
+        run: |
+          set -euo pipefail
+          for source in \
+            profile-summary-card-output/github/3-stats.svg \
+            profile-summary-card-output/github/1-repos-per-language.svg; do
+            if [[ ! -s "$source" ]]; then
+              echo "::error title=Stats card generation failed::Missing $source. Add PROFILE_STATS_TOKEN with read-only public repository and profile access, then rerun."
+              exit 1
+            fi
+          done
+          mkdir -p dist
+          cp profile-summary-card-output/github/3-stats.svg dist/stats-light.svg
+          cp profile-summary-card-output/github/1-repos-per-language.svg dist/languages-light.svg
+
       - name: Generate dark GitHub summary cards
         uses: vn7n24fzkq/github-profile-summary-cards@013f426c6138c2ae6950be05416128a1b358a6d5
         env:
@@ -39,13 +54,10 @@ jobs:
           THEME: github_dark
           AUTO_PUSH: false
 
-      - name: Stage summary cards for publication
+      - name: Stage dark summary cards
         run: |
           set -euo pipefail
-          mkdir -p dist
           for source in \
-            profile-summary-card-output/github/3-stats.svg \
-            profile-summary-card-output/github/1-repos-per-language.svg \
             profile-summary-card-output/github_dark/3-stats.svg \
             profile-summary-card-output/github_dark/1-repos-per-language.svg; do
             if [[ ! -s "$source" ]]; then
@@ -53,8 +65,7 @@ jobs:
               exit 1
             fi
           done
-          cp profile-summary-card-output/github/3-stats.svg dist/stats-light.svg
-          cp profile-summary-card-output/github/1-repos-per-language.svg dist/languages-light.svg
+          mkdir -p dist
           cp profile-summary-card-output/github_dark/3-stats.svg dist/stats-dark.svg
           cp profile-summary-card-output/github_dark/1-repos-per-language.svg dist/languages-dark.svg
 
